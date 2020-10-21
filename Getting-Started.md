@@ -4,6 +4,7 @@
 * ⏬ [Deploy and Configure the User Profile](Deploy-And-Configure-the-User-Profile)
 * ⏬ [Connecting to the User Profile](Connecting-User-Profile)
 * ⏬ [Profile Edition](Profile-Edition)
+* ⏬ [Profile Removal](Profile-Removal)
 * ⏬ [API Keys Management](API-Keys-Management)
 * ⏬ [License Management](License-Management)
 
