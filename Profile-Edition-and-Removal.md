@@ -23,9 +23,7 @@ Once the update is done you must press the submit button to apply the changes.
 The User profile also provides the way of deleting the user credentials from the Login Service. 
 To do that just click the tab on top that says 'Delete Profile' and it will redirect to the confirmation page.
 This page looks like this
-> [Screenshot]
+> [SCREENSHOT]
 
 
 When pressed the button, a mail will be sent to the user according to the mail registered while creating that user that will contain a link that will confirm the action.
-
-> ⏭️ Next step: [API Keys and License Management](API-Keys-and-License-Management)
