@@ -11,6 +11,8 @@ This will redirect to a list of attributes that may be modified. It looks like t
 The values on the left are the attribute names and on the right of the table, the values of the attributes that can be modified.
 Once the update is done you must press the submit button to apply the changes.
 
+> ⏭️ Next step: [API Keys and License Management](API-Keys-and-License-Management)
+
 ## Profile Removal
 
 The User profile also provides the way of deleting the user credentials from the Login Service. 
