@@ -7,4 +7,4 @@ The User Profile service is exposed as a web interface through the endpoint '/we
 At this point, if you have signed into Gluu, the Single Sign On feature of the Login Service should automatically log in the user profile interface. In case the credentials had never been filled, you can use the administrator credentials defined in the configuration file of the repository.
 
 
-> ⏭️ Next step: [Profile-Edition](Profile-Edition)
+> ⏭️ Next step: [Profile-Edition](Profile-Edition-and-removal)
