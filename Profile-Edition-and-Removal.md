@@ -18,3 +18,5 @@ To do that just click the tab on top that says 'Delete Profile' and it will redi
 This page looks like this
 [Screenshot]
 When pressed the button, a mail will be sent to the user according to the mail registered while creating that user that will contain a link that will confirm the action.
+
+> ⏭️ Next step: [Profile-Edition](Profile-Edition-and-removal)
