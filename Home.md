@@ -3,10 +3,11 @@
 * ▶️ [Getting Started (this page)](#user-profile-getting-started)
 * ⏬ [Deploy and Configure the User Profile](Deploy-And-Configure-the-User-Profile)
 * ⏬ [Connecting to the User Profile](Connecting-to-the-User-Profile)
-* ⏬ [Profile Edition](Profile-Edition)
-* ⏬ [Profile Removal](Profile-Removal)
-* ⏬ [API Keys Management](API-Keys-Management)
+* ⏬ [Profile Edition](Profile-Edition-and-removal)
+* ⏬ [Profile Removal](Profile-edition-and-Removal)
+* ⏬ [API Keys Management](API-Keys)
 * ⏬ [License Management](License-Management)
+* ⏬ [Terms and Conditions](Terms-and-conditions)
 
 # User Profile Preparation
 
