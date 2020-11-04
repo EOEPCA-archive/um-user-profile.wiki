@@ -1,2 +1,4 @@
 
+
 The User Profile service is exposed as a web interface through the endpoint '/web_ui'. The domain is hosted by the Login Service and it will ask for credentials in order to log into the service.
+At this point, if you have signed into Gluu, the Single Sign On feature should automatically log in the user profile interface. In case the credentials had never been filled, you can use the administrator credentials defined in the configuration file of the repository.
