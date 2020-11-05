@@ -6,6 +6,8 @@ This attribute can easily be modified with the interface in the 'API Management'
 # Modifying T&C
 
 The page will show an empty list by default that can be incremented by filling the values on the input text.
+
+
 [[https://github.com/EOEPCA/um-user-profile/blob/develop/images/06-TyC.PNG]]
 
 The terms on the left of the table represents the name of the document, while the values on the right are the Terms and Conditions applied to that document
