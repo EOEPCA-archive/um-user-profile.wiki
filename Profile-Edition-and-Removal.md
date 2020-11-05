@@ -7,7 +7,7 @@ There is a navigation bar on top of the page with a few options.
 
 In order to edit you attributes click on the Profile Management tab on the navigation bar.
 This will redirect to a list of attributes that may be modified. It looks like the image below.
-[[images/02-attr.PNG]]
+[[https://github.com/EOEPCA/um-user-profile/blob/develop/images/02-attr.PNG]]
 
 The values on the left are the attribute names and on the right of the table, the values of the attributes that can be modified.
 Notice that there are some values that can't be modified, that is an expected behaviour of the user profile since there are some attributes that shouldn't be updated
@@ -25,7 +25,7 @@ This will automatically update the values to the profile in the Login Service.
 The User profile also provides the way of deleting the user credentials from the Login Service. 
 To do that just click the tab on top that says 'Delete Profile' and it will redirect to the confirmation page.
 This page looks like this
-> [[03-Delete.PNG]]
+> [[https://github.com/EOEPCA/um-user-profile/blob/develop/images/03-Delete.PNG]]
 
 
 When pressed the button, a mail will be sent to the user according to the mail registered while creating that user that will contain a link that will confirm the action.
