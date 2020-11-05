@@ -5,6 +5,8 @@ The User Profile service is exposed as a web interface through the endpoint '/we
 
 # Logging In
 
+[[https://github.com/EOEPCA/um-user-profile/blob/develop/images/01-login.PNG]]
+
 At this point, if you have signed into Gluu, the Single Sign On feature of the Login Service should automatically log in the user profile interface. In case the credentials had never been filled, locally you can use the administrator credentials defined in the configuration file of the repository.
 
 
