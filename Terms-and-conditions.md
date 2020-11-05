@@ -1,7 +1,7 @@
 # Getting Started
 
 One of the attributes of the user is the Terms and Conditions Document which value is stored as a list of keys and values in JSON format.
-This attribute can easily be modified with the interface in the 'API Management' tab on the navigatino bar.
+This attribute can easily be modified with the interface in the 'API Management' tab on the navigation bar.
 
 # Modifying T&C
 
