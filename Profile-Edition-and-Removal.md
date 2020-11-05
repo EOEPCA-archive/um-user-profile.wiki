@@ -10,7 +10,9 @@ This will redirect to a list of attributes that may be modified. It looks like t
 > [SCREENSHOT]
 
 The values on the left are the attribute names and on the right of the table, the values of the attributes that can be modified.
-Once the update is done you must press the submit button to apply the changes.
+Notice that there are some values that can't be modified, that is an expected behaviour of the user profile since there are some attributes that shouldn't be updated
+Once all modificatinos are done you must press the submit button to apply the changes.
+This will automatically update the values to the profile in the Login Service.
 
 > The three last values of the table have a JSON format that each of one can be manually modified as well in their personal edition page defined on the next step
 
