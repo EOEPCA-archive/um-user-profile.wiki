@@ -17,7 +17,7 @@ This will automatically update the values to the profile in the Login Service.
 > The three last values of the table have a JSON format that each of one can be manually modified as well in their personal edition page defined on the next step
 
 
-> ⏭️ Next step: [API Keys and License Management](API-Keys-and-License-Management)
+> ⏭️ Next step: [API Keys](API-Keys)
 
 
 ## Profile Removal
