@@ -17,4 +17,5 @@ Once the configuration has been made, the image will be created with the followi
 Then you can run the container with the image created with:
 >`docker run <imageID>`
 
+The service should be visible at the endpoint /web_ui of the domain specified in the configuration file.
 > ⏭️ Next step: [Connecting to the User Profile](Connecting-to-the-User-Profile)
