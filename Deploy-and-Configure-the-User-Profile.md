@@ -13,6 +13,7 @@ All manual configuration (domain, scopes, clients...) must be updated in the con
 
 Once the configuration has been made, the image will be created with the following command:
 >`docker build . -t <image_name>`
+
 Then you can run the container with the image created with:
 >`docker run <imageID>`
 
