@@ -1,3 +1,11 @@
+* ▶️ [Getting Started (this page)](Home)
+* ⏬ [Deploy and Configure the User Profile](Deploy-And-Configure-the-User-Profile)
+* ⏬ [Connecting to the User Profile](Connecting-to-the-User-Profile)
+* ⏬ [Profile Edition and Removal](Profile-Edition-and-Removal)
+* ⏬ [API Keys Management](API-Keys)
+* ⏬ [License Management](License-Management)
+* ⏬ [Terms and Conditions](Terms-and-conditions)
+
 # Getting Started
 
 One of the attributes of the user is the APIKeys which value is stored as a list of keys and values in JSON format.
