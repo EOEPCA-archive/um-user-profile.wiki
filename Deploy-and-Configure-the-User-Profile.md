@@ -1,5 +1,5 @@
-* ▶️ [Getting Started (this page)](Home)
-* ⏬ [Deploy and Configure the User Profile](Deploy-And-Configure-the-User-Profile)
+* ⏬ [Getting Started](Home)
+* ▶️ [Deploy and Configure the User Profile](Deploy-And-Configure-the-User-Profile)
 * ⏬ [Connecting to the User Profile](Connecting-to-the-User-Profile)
 * ⏬ [Profile Edition and Removal](Profile-Edition-and-Removal)
 * ⏬ [API Keys Management](API-Keys)
