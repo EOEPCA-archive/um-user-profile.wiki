@@ -1,4 +1,4 @@
-* ▶️ [Getting Started (this page)](#user-profile-getting-started)
+* ▶️ [Getting Started (this page)](Home)
 * ⏬ [Deploy and Configure the User Profile](Deploy-And-Configure-the-User-Profile)
 * ⏬ [Connecting to the User Profile](Connecting-to-the-User-Profile)
 * ⏬ [Profile Edition](Profile-Edition-and-removal)
