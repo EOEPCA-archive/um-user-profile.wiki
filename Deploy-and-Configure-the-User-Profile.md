@@ -45,7 +45,7 @@ Installed Minikube  (Can be achieved by following the instructions in the main [
 In order to deploy this repository with Helm Charts is needed to navigate to the ```/charts``` path within the repository.
 Run the following command specifying the name of the release:
 
-```sudo helm install --name myRelease ./user-profile/```
+```helm install --name myRelease ./user-profile/```
 
 
 
