@@ -1,8 +1,9 @@
 * ⏬ [Getting Started](Home)
 * ⏬ [Deploy and Configure the User Profile](Deploy-And-Configure-the-User-Profile)
+* ⏬ [Chart Configuration](Chart-Configuration)
 * ⏬ [Connecting to the User Profile](Connecting-to-the-User-Profile)
 * ⏬ [Profile Edition and Removal](Profile-Edition-and-Removal)
-* ▶️ [API Keys Management](API-Keys)
+* ▶️ [API Keys Management (this page)](API-Keys)
 * ⏬ [License Management](License-Management)
 * ⏬ [Terms and Conditions](Terms-and-conditions)
 
