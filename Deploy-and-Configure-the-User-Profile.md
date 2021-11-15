@@ -49,4 +49,4 @@ Run the following command specifying the name of the release:
 
 
 
-> ⏭️ Next step: [Connecting to the User Profile](Connecting-to-the-User-Profile)
+> ⏭️ Next step: [Chart Configuration](Chart-Configuration)
