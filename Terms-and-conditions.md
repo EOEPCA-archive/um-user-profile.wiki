@@ -26,4 +26,4 @@ Once the changes are made the list will update when clicking the apply button.
 The attribute will be stroed within the user data in the login service, this can be checked by logging in nto gluu and navigating to the user data. The values updated from the Terms and Conditions editor should be updated in Gluu's interface.
 
 
-> ⏭️ Go Home: [Home](home)
+> ⏭️ Next step: [Resource Control Monitoring](Resource-Control-Monitoring)
