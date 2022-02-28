@@ -6,6 +6,7 @@
 * ⏬ [API Keys Management](API-Keys)
 * ▶️ [License Management (this page)](License-Management)
 * ⏬ [Terms and Conditions](Terms-and-conditions)
+* ⏬ [Resource Control Monitoring](Resource-Control-Monitoring)
 
 # Getting Started
 
