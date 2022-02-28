@@ -6,6 +6,7 @@
 * ⏬ [API Keys Management](API-Keys)
 * ⏬ [License Management](License-Management)
 * ⏬ [Terms and Conditions](Terms-and-conditions)
+* ⏬ [Resource Control Monitoring](Resource-Control-Monitoring)
 
 
 # HELM Chart for the User Profile
